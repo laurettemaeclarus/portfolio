@@ -103,7 +103,7 @@ export const projects: Project[] = [
       { label: "Login", src: "/videos/projects/gamepoint_login.mp4" },
     ],
     githubUrl: "https://github.com/markclarus1990/gamepoint",
-    liveUrl: "https://gamepoint-orpin.vercel.app/",
+    liveUrl: "https://gpointv2.vercel.app/",
   },
   {
     title: "MarkPos — Point of Sale System",
@@ -118,7 +118,7 @@ export const projects: Project[] = [
       "Receipt generation",
     ],
     image: "/images/projects/pos/pos-pos.PNG",
-    liveUrl: "https://markpos.vercel.app/",
+    liveUrl: "https://markposv2.vercel.app/",
   },
   {
     title: "Hop On Hop Off Australia",
